@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pesan Anonim</title>
+
+  <style>
+    body{
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg,#4f46e5,#9333ea);
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      margin:0;
+    }
+
+    .box{
+      background:white;
+      padding:25px;
+      width:350px;
+      border-radius:20px;
+      box-shadow:0 10px 20px rgba(0,0,0,0.2);
+    }
+
+    h2{
+      text-align:center;
+      color:#333;
+    }
+
+    textarea{
+      width:100%;
+      height:120px;
+      margin-top:15px;
+      border-radius:12px;
+      border:2px solid #ddd;
+      padding:10px;
+      resize:none;
+      font-size:15px;
+    }
+
+    button{
+      width:100%;
+      margin-top:15px;
+      padding:12px;
+      border:none;
+      border-radius:12px;
+      background:#7c3aed;
+      color:white;
+      font-size:16px;
+      cursor:pointer;
+    }
+
+    button:hover{
+      background:#5b21b6;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box">
+    <h2>Pesan Anonim ✨</h2>
+
+    <form action="https://formsubmit.co/hyflik@ege.my.id" method="POST">
+
+      <!-- Pesan -->
+      <textarea name="Pesan" placeholder="Tulis pesan..." required></textarea>
+
+      <!-- Anti spam -->
+      <input type="hidden" name="_captcha" value="false">
+
+      <!-- Setelah kirim -->
+      <input type="hidden" name="_next" value="https://google.com">
+
+      <button type="submit">Kirim</button>
+    </form>
+  </div>
+
+</body>
+</html>
